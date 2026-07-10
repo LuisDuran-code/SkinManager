@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SkinManager.API/SkinManager.API.csproj" />
+    <Project Path="src/SkinManager.Application/SkinManager.Application.csproj" />
+    <Project Path="src/SkinManager.Domain/SkinManager.Domain.csproj" />
+    <Project Path="src/SkinManager.Infrastructure/SkinManager.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SkinManager.IntegrationTests/SkinManager.IntegrationTests.csproj" />
+    <Project Path="tests/SkinManager.UnitTests/SkinManager.UnitTests.csproj" />
+  </Folder>
+</Solution>

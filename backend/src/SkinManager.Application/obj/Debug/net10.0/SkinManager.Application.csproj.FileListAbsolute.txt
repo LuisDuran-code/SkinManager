@@ -1,0 +1,15 @@
+c:\Projects\SkinManager\backend\src\SkinManager.Application\bin\Debug\net10.0\SkinManager.Application.deps.json
+C:\Projects\SkinManager\backend\src\SkinManager.Application\bin\Debug\net10.0\SkinManager.Application.dll
+C:\Projects\SkinManager\backend\src\SkinManager.Application\bin\Debug\net10.0\SkinManager.Application.pdb
+C:\Projects\SkinManager\backend\src\SkinManager.Application\bin\Debug\net10.0\SkinManager.Domain.dll
+C:\Projects\SkinManager\backend\src\SkinManager.Application\bin\Debug\net10.0\SkinManager.Domain.pdb
+C:\Projects\SkinManager\backend\src\SkinManager.Application\obj\Debug\net10.0\SkinManager.Application.csproj.AssemblyReference.cache
+C:\Projects\SkinManager\backend\src\SkinManager.Application\obj\Debug\net10.0\SkinManager.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\SkinManager\backend\src\SkinManager.Application\obj\Debug\net10.0\SkinManager.Application.AssemblyInfoInputs.cache
+C:\Projects\SkinManager\backend\src\SkinManager.Application\obj\Debug\net10.0\SkinManager.Application.AssemblyInfo.cs
+C:\Projects\SkinManager\backend\src\SkinManager.Application\obj\Debug\net10.0\SkinManager.Application.csproj.CoreCompileInputs.cache
+c:\Projects\SkinManager\backend\src\SkinManager.Application\obj\Debug\net10.0\SkinMana.933F884F.Up2Date
+C:\Projects\SkinManager\backend\src\SkinManager.Application\obj\Debug\net10.0\SkinManager.Application.dll
+C:\Projects\SkinManager\backend\src\SkinManager.Application\obj\Debug\net10.0\refint\SkinManager.Application.dll
+C:\Projects\SkinManager\backend\src\SkinManager.Application\obj\Debug\net10.0\SkinManager.Application.pdb
+c:\Projects\SkinManager\backend\src\SkinManager.Application\obj\Debug\net10.0\ref\SkinManager.Application.dll

@@ -1,0 +1,17 @@
+c:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\bin\Debug\net10.0\SkinManager.Infrastructure.deps.json
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\bin\Debug\net10.0\SkinManager.Infrastructure.dll
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\bin\Debug\net10.0\SkinManager.Infrastructure.pdb
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\bin\Debug\net10.0\SkinManager.Application.dll
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\bin\Debug\net10.0\SkinManager.Domain.dll
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\bin\Debug\net10.0\SkinManager.Application.pdb
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\bin\Debug\net10.0\SkinManager.Domain.pdb
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\obj\Debug\net10.0\SkinManager.Infrastructure.csproj.AssemblyReference.cache
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\obj\Debug\net10.0\SkinManager.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\obj\Debug\net10.0\SkinManager.Infrastructure.AssemblyInfoInputs.cache
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\obj\Debug\net10.0\SkinManager.Infrastructure.AssemblyInfo.cs
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\obj\Debug\net10.0\SkinManager.Infrastructure.csproj.CoreCompileInputs.cache
+c:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\obj\Debug\net10.0\SkinMana.7CC04C2E.Up2Date
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\obj\Debug\net10.0\SkinManager.Infrastructure.dll
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\obj\Debug\net10.0\refint\SkinManager.Infrastructure.dll
+C:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\obj\Debug\net10.0\SkinManager.Infrastructure.pdb
+c:\Projects\SkinManager\backend\src\SkinManager.Infrastructure\obj\Debug\net10.0\ref\SkinManager.Infrastructure.dll

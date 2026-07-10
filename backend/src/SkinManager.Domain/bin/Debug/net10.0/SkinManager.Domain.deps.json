@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SkinManager.Domain/1.0.0": {
+        "runtime": {
+          "SkinManager.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SkinManager.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SkinManager.Infrastructure/1.0.0": {
+        "dependencies": {
+          "SkinManager.Application": "1.0.0",
+          "SkinManager.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SkinManager.Infrastructure.dll": {}
+        }
+      },
+      "SkinManager.Application/1.0.0": {
+        "dependencies": {
+          "SkinManager.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SkinManager.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SkinManager.Domain/1.0.0": {
+        "runtime": {
+          "SkinManager.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SkinManager.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SkinManager.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SkinManager.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
